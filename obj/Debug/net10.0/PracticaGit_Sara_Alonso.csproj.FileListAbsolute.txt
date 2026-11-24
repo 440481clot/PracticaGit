@@ -1,0 +1,15 @@
+C:\Users\saraa\source\repos\PracticaGit_Sara_Alonso\PracticaGit_Sara_Alonso\bin\Debug\net10.0\PracticaGit_Sara_Alonso.exe
+C:\Users\saraa\source\repos\PracticaGit_Sara_Alonso\PracticaGit_Sara_Alonso\bin\Debug\net10.0\PracticaGit_Sara_Alonso.deps.json
+C:\Users\saraa\source\repos\PracticaGit_Sara_Alonso\PracticaGit_Sara_Alonso\bin\Debug\net10.0\PracticaGit_Sara_Alonso.runtimeconfig.json
+C:\Users\saraa\source\repos\PracticaGit_Sara_Alonso\PracticaGit_Sara_Alonso\bin\Debug\net10.0\PracticaGit_Sara_Alonso.dll
+C:\Users\saraa\source\repos\PracticaGit_Sara_Alonso\PracticaGit_Sara_Alonso\bin\Debug\net10.0\PracticaGit_Sara_Alonso.pdb
+C:\Users\saraa\source\repos\PracticaGit_Sara_Alonso\PracticaGit_Sara_Alonso\obj\Debug\net10.0\PracticaGit_Sara_Alonso.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\saraa\source\repos\PracticaGit_Sara_Alonso\PracticaGit_Sara_Alonso\obj\Debug\net10.0\PracticaGit_Sara_Alonso.AssemblyInfoInputs.cache
+C:\Users\saraa\source\repos\PracticaGit_Sara_Alonso\PracticaGit_Sara_Alonso\obj\Debug\net10.0\PracticaGit_Sara_Alonso.AssemblyInfo.cs
+C:\Users\saraa\source\repos\PracticaGit_Sara_Alonso\PracticaGit_Sara_Alonso\obj\Debug\net10.0\PracticaGit_Sara_Alonso.csproj.CoreCompileInputs.cache
+C:\Users\saraa\source\repos\PracticaGit_Sara_Alonso\PracticaGit_Sara_Alonso\obj\Debug\net10.0\PracticaGit_Sara_Alonso.dll
+C:\Users\saraa\source\repos\PracticaGit_Sara_Alonso\PracticaGit_Sara_Alonso\obj\Debug\net10.0\refint\PracticaGit_Sara_Alonso.dll
+C:\Users\saraa\source\repos\PracticaGit_Sara_Alonso\PracticaGit_Sara_Alonso\obj\Debug\net10.0\PracticaGit_Sara_Alonso.pdb
+C:\Users\saraa\source\repos\PracticaGit_Sara_Alonso\PracticaGit_Sara_Alonso\obj\Debug\net10.0\PracticaGit_Sara_Alonso.genruntimeconfig.cache
+C:\Users\saraa\source\repos\PracticaGit_Sara_Alonso\PracticaGit_Sara_Alonso\obj\Debug\net10.0\ref\PracticaGit_Sara_Alonso.dll
+C:\Users\saraa\source\repos\PracticaGit_Sara_Alonso\PracticaGit_Sara_Alonso\obj\Debug\net10.0\Practica.D4497268.Up2Date
